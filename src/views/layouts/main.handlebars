@@ -1,0 +1,23 @@
+<h1>Lista de Productos</h1>
+<ul id="lista-productos">
+  {{#each productos}}
+    <li>
+      {{this.nombre}} - ${{this.precio}}
+      <button onclick="eliminarProducto({{this.id}})">Eliminar</button>
+    </li>
+  {{else}}
+    <li>No hay productos aún.</li>
+  {{/each}}
+</ul>
+
+<form id="form-producto">
+  <input type="text" id="nombre" placeholder="Nombre" required>
+  <input type="number" id="precio" placeholder="Precio" required>
+  <button type="submit">Agregar Producto</button>
+</form>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.min.js"></script>
+<script src="js/main.js"></script>
+
+
+</body>
+</html>
