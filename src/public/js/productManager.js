@@ -1,5 +1,5 @@
 import fs from "fs/promises";
-const path = "./src/persistencia/products.json"; // <-- Corrige la ruta
+const path = "./src/persistencia/products.json";
 
 export async function getProducts() {
   try {
